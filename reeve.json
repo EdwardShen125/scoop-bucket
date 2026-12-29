@@ -1,19 +1,19 @@
 {
-    "version": "0.16.0",
+    "version": "0.17.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EdwardShen125/reeve/releases/download/v0.16.0/reeve_0.16.0_windows_amd64.zip",
+            "url": "https://github.com/EdwardShen125/reeve/releases/download/v0.17.0/reeve_0.17.0_windows_amd64.zip",
             "bin": [
                 "reeve.exe"
             ],
-            "hash": "a0c9cbd1409fa7c656802223116582504ecc6f401866fcd7f2d7cf6e4751b298"
+            "hash": "4d74a992c2063ad3a5a3de67cbe2268b48137ff93004d91bf326f487453ab6af"
         },
         "arm64": {
-            "url": "https://github.com/EdwardShen125/reeve/releases/download/v0.16.0/reeve_0.16.0_windows_arm64.zip",
+            "url": "https://github.com/EdwardShen125/reeve/releases/download/v0.17.0/reeve_0.17.0_windows_arm64.zip",
             "bin": [
                 "reeve.exe"
             ],
-            "hash": "10bbf329ce737447866f9cbade41708173dca8548ebbffe19c083c7803e4051b"
+            "hash": "dc0bcb6ae5b76ceae3fe6cb251811af8a22b62e51bc22e3c0af645ed6f63914b"
         }
     },
     "homepage": "https://github.com/EdwardShen125/reeve",
